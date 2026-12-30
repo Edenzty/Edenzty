@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="180" viewBox="0 0 1080 180" role="img" aria-labelledby="title desc">
+  <title id="title">Edenzty · AI Product Portfolio</title>
+  <desc id="desc">A magnifying glass highlights a passage in a source document.</desc>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="22%">
+      <stop stop-color="#0a1d33"/>
+      <stop offset=".60" stop-color="#10304b"/>
+      <stop offset="1" stop-color="#135359"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#aeffec" opacity=".28"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="180" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" stroke-linecap="round">
+    <rect width="1080" height="180" fill="url(#sky)"/>
+    <rect x="396" width="684" height="180" fill="url(#grid)"/>
+    <g fill="none" stroke="#69dcda" stroke-width="1.5" opacity=".4">
+      <path d="M358 186C475 183 491 48 608 48H730M398 186C507 180 518 74 630 74H740M448 186C538 179 572 100 652 100H730M500 186C568 175 606 126 676 126H730"/>
+      <path d="M888 115H969Q1000 115 1016 88L1088 -26M888 140H987Q1018 140 1034 113L1088 28M888 165H1005Q1036 165 1052 138L1088 82"/>
+    </g>
+    <g fill="#87f6d6">
+      <circle cx="608" cy="48" r="4.5"/><circle cx="630" cy="74" r="3.5"/><circle cx="969" cy="115" r="4.5"/>
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="46" y="96" font-size="76" letter-spacing="-2.5" font-weight="700" fill="#f5fafc">Edenzty</text>
+      <path d="M50 134h31" stroke="#75edd1" stroke-width="4"/>
+      <text x="96" y="140" font-size="18" font-weight="600" letter-spacing="3.3" fill="#96f4dc">AI PRODUCT PORTFOLIO</text>
+    </g>
+    <g transform="rotate(-9 786 95)" stroke-width="2">
+      <rect x="709" y="25" width="191" height="130" rx="13" fill="#18495f" stroke="#59aea9"/>
+      <rect x="723" y="35" width="191" height="130" rx="13" fill="#216177" stroke="#8ddccb"/>
+    </g>
+    <rect x="743" y="19" width="191" height="137" rx="13" fill="#effaff"/>
+    <path d="M767 43h47" stroke="#21556d" stroke-width="8"/>
+    <path d="M767 66h134M767 83h91M767 118h122M767 135h49" stroke="#a2c3d4" stroke-width="5"/>
+    <rect x="761" y="93" width="135" height="16" rx="4" fill="#7aecd1"/>
+    <path d="M767 101h107" stroke="#096660" stroke-width="4"/>
+    <path d="m927 119 42 38" stroke="#0d273d" stroke-width="19"/>
+    <path d="m930 122 39 35" stroke="#87f6d6" stroke-width="11"/>
+    <circle cx="897" cy="92" r="45" fill="#e2f7ff" stroke="#0d273d" stroke-width="10"/>
+    <circle cx="897" cy="92" r="42" fill="none" stroke="#60dfc3" stroke-width="4"/>
+    <path d="M870 76h47M875 115h32" stroke="#93bacd" stroke-width="6"/>
+    <rect x="862" y="85" width="70" height="20" rx="5" fill="#60eac6"/>
+    <path d="M870 95h50" stroke="#12545c" stroke-width="5"/>
+    <path d="M995 30v22m-11-11h22M679 108v14m-7-7h14" stroke="#b2f6e7" stroke-width="3"/>
+  </g>
+</svg>
