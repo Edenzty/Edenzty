@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 30" width="422" height="30" role="img" aria-labelledby="title">
-  <title id="title">做能核对出处的 RAG 问答。 检查 29 分钟和 30 分钟的处理差异。 验证权限变化后哪些记忆仍能保留。</title>
+  <title id="title">查手册时，怎样才能少翻几页？ 任务中断了，能从上一步继续吗？ 权限变了，Agent 该忘掉什么？</title>
   <style>.copy{fill:#192d48}.accent{fill:#017366}
 @media(prefers-color-scheme:dark){.copy{fill:#e5efff}.accent{fill:#b4f699}}
 @media(prefers-reduced-motion:no-preference){
@@ -11,8 +11,8 @@
 @media(prefers-reduced-motion:reduce){.l1,.l2,.cursor{display:none}}</style>
   <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
 <path d="m3 8 7 7-7 7" stroke="#139683" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="line l0" opacity="1"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">做能核对出处的 RAG 问答。<tspan class="accent cursor">▍</tspan></text></g>
-<g class="line l1" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">检查 29 分钟和 30 分钟的处理差异。<tspan class="accent cursor">▍</tspan></text></g>
-<g class="line l2" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">验证权限变化后哪些记忆仍能保留。<tspan class="accent cursor">▍</tspan></text></g>
+<g class="line l0" opacity="1"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">查手册时，怎样才能少翻几页？<tspan class="accent cursor">▍</tspan></text></g>
+<g class="line l1" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">任务中断了，能从上一步继续吗？<tspan class="accent cursor">▍</tspan></text></g>
+<g class="line l2" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">权限变了，Agent 该忘掉什么？<tspan class="accent cursor">▍</tspan></text></g>
   </g>
 </svg>

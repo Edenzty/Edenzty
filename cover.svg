@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 200" width="1080" height="200" role="img" aria-labelledby="title">
-  <title id="title">tangyun zhu · Edenzty · 北京交通大学通信工程硕士在读 · 2028 届 · AI 产品经理实习 · 宝可梦爱好者</title>
+  <title id="title">tangyun zhu · Edenzty · 北京交通大学通信工程硕士在读 · 2028 届 · 宝可梦爱好者</title>
   <style>.track{stroke-dasharray:64 1000;stroke-dashoffset:-320;animation:follow 10s linear infinite}
 @keyframes follow{0%{stroke-dashoffset:65}95%,100%{stroke-dashoffset:-670}}
 @media(prefers-reduced-motion:reduce){.track{animation:none;stroke-dasharray:0 1;opacity:0}}</style>
@@ -8,10 +8,10 @@
   <stop stop-color="#0d152a"/><stop offset="1" stop-color="#172449"/>
 </linearGradient></defs><rect width="1080" height="200" rx="18" fill="url(#night)"/>
 <circle cx="46" cy="41" r="5" fill="#caff91"/>
-<text x="63" y="48" font-size="18" letter-spacing="3" font-weight="650" fill="#caff91">EDENZTY / AI PRODUCT LAB</text>
+<text x="63" y="48" font-size="18" letter-spacing="3" font-weight="650" fill="#caff91">HELLO, I’M</text>
 <text x="38" y="119" font-size="55" letter-spacing="-1.4" font-weight="700" fill="#f9fcff">tangyun zhu</text>
 <path d="M402 86v35" stroke="#7589ab" stroke-width="2"/>
-<text x="426" y="114" font-weight="600" font-size="29" fill="#caff91">AI 产品经理实习</text>
+<text x="426" y="115" font-weight="600" font-size="33" fill="#caff91">@Edenzty</text>
 <text x="40" y="167" font-size="23" letter-spacing="1" fill="#e4efff">北京交通大学　·　通信工程硕士在读　·　2028 届</text>
 <g transform="translate(426 19)">
   <rect width="203" height="44" rx="22" fill="#23344f" stroke="#455b77"/>

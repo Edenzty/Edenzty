@@ -1,33 +1,39 @@
 <picture>
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Edenzty/Edenzty/main/assets/mobile.svg">
-  <img width="1080" src="./cover.svg" alt="tangyun zhu · Edenzty · 北京交通大学通信工程硕士在读 · 2028 届 · AI 产品经理实习 · 宝可梦爱好者">
+  <img width="1080" src="./cover.svg" alt="tangyun zhu · Edenzty · 北京交通大学通信工程硕士在读 · 2028 届 · 宝可梦爱好者">
 </picture>
 
-![RAG 引文查证、预约规则验收和 Agent 记忆权限验证](./assets/typing.svg)
+![查手册时，怎样才能少翻几页？任务中断了，能从上一步继续吗？权限变了，Agent 该忘掉什么？](./assets/typing.svg)
 
-我在找 **AI 产品经理实习**，正在做企业知识问答和流程自动化原型。做技术支持工具时，我希望用户能核对答案的出处，查不到依据时也知道下一步怎么做。
+## 兴趣与研究
 
-**研究兴趣**　Agent 记忆与访问控制。权限变化后，同一条摘要里哪些内容应当移除，哪些仍可保留？
+- **AI 产品与应用开发**　我喜欢做能省掉几步操作的小工具。比如查技术手册时，点一下回答里的引文，就能看到原文对应的那一行。
+- **嵌入式与通信**　我想试试在开发板上跑一个小型助手，看看断网时，哪些任务还能靠设备自己完成。
+- **研究方向**　我关注 Agent 记忆与访问控制。一个人调岗后失去了部分文档的访问权，助手以前记下的摘要里，哪些内容还能告诉他？
 
 [![Python](./assets/python.svg)](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md) [![FastAPI](./assets/fastapi.svg)](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md) [![LangGraph](./assets/langgraph.svg)](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md#任务中断后如何继续) [![SQLite](./assets/sqlite.svg)](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md#任务中断后如何继续) [![Promptfoo](./assets/promptfoo.svg)](https://github.com/Edenzty/MeetingRoomAssistant/blob/main/docs/REPLAY.md) [![RICE](./assets/rice.svg)](https://github.com/Edenzty/MeetingRoomAssistant/blob/main/docs/PRODUCT_REVIEW.md)
 
 <details>
-<summary>教育经历、求职城市与技术实践</summary>
+<summary>更多关于我</summary>
 
 - **教育经历**　北京交通大学通信工程专业硕士在读，预计 2028 年 6 月毕业。本科就读于九江学院电子信息工程专业，2026 年 6 月毕业。
-- **求职方向**　关注企业知识库、研发工具和内部流程自动化。意向城市为北京、上海、苏州、杭州、深圳、广州，其他城市也可以考虑。
 - **产品实践**　把业务规则拆成操作流程和验收用例，用 RICE 排需求优先级，用 Promptfoo 复核答复，从采纳看板回查原始问题。
 - **技术实践**　在开源项目基础上，借助 Codex 搭建原型。用 FastAPI 提供问答接口，Deep Agents 调用检索工具，LangGraph 将任务进度保存在 SQLite。对比过 BM25 关键词检索、BGE 向量检索和 RRF 排名融合。
 - **研究实践**　参与了 [Agent 记忆迁移的权限验证](https://github.com/Edenzty/AgentMemoryChecks/blob/main/docs/METHOD.md)，也按论文给出的实验条件复现过车联网安全研究。
 - **语言与工具**　通过大学英语六级和计算机二级，具备 Python 与 SQL 基础，使用 Git 管理版本。
+- **实习意向**　对 AI 产品设计和应用开发都感兴趣。优先考虑北京、上海、苏州、杭州、深圳、广州，其他城市也可以。
 
 </details>
+
+## 项目实践
 
 [![CMRC 2018 本地问答，答案与出处均匹配的题数从 67/200 变为 92/200](./assets/qa.svg)](https://github.com/Edenzty/InsightAgent/blob/main/docs/PUBLIC_RETRIEVAL.md#本地问答对照) [![会议室预约助手，两版存档答复按同一标准复判，分别通过 9/14 和 14/14](./assets/room.svg)](https://github.com/Edenzty/MeetingRoomAssistant/blob/main/docs/REPLAY.md) [![记忆权限验证，24 组合成用例中 8 组未导入，8 组重建，8 组完整保留](./assets/memory.svg)](https://github.com/Edenzty/AgentMemoryChecks/blob/main/evidence/cases.csv)
 
 ### [InsightAgent](https://github.com/Edenzty/InsightAgent) · 技术手册问答与查证
 
 排查 `HTTP 403` 时，技术支持人员只选了网络连接手册。找不到依据时，页面保留原问题，等用户点击「改查全部可见手册」后，按当前权限重查。点开引文就能核对手册版本和原文第 7 行。
+
+问答任务中断后，怎么接着查？我用 LangGraph 把进度保存在 SQLite 里，恢复时沿用原来的手册版本。[恢复机制](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md#任务中断后如何继续) · [进程中断测试](https://github.com/Edenzty/InsightAgent/blob/main/tests/test_recovery.py#L74-L87)
 
 [操作截图](https://github.com/Edenzty/InsightAgent#选错手册时用户如何找到依据)　·　[两部门三账号演练](https://github.com/Edenzty/InsightAgent/blob/main/docs/TEAM_ACCESS.md)　·　[技术实现](https://github.com/Edenzty/InsightAgent/blob/main/docs/PROJECT_MAP.md)　·　[采纳看板](https://github.com/Edenzty/InsightAgent#回答有没有被采用)
 
