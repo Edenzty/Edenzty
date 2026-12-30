@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 138" width="258" height="138" role="img" aria-labelledby="title">
+  <title id="title">答案与出处均匹配 · 67 → 92 / 200 题 · CMRC 2018 · 本地问答对照</title>
+
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<rect x=".5" y=".5" width="257" height="137" rx="11" fill="#effbf7" stroke="#c7e8de"/>
+<g transform="translate(15 17) scale(0.735)" fill="none" stroke="#05756b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></g>
+<text x="39" y="31" font-weight="650" font-size="14.5" fill="#05756b">答案与出处均匹配</text>
+<g transform="translate(226 17) scale(0.65)" fill="none" stroke="#05756b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+<text x="15" y="71" fill="#16243a" font-size="28" font-weight="700">67</text>
+<g transform="translate(17 0)"><path d="M43 61h18m-6-6 6 6-6 6" fill="none" stroke="#05756b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="71" fill="#16243a" font-size="28" font-weight="700">92</text></g>
+<text x="129" y="70" fill="#435468" font-size="13">/ 200 题</text>
+<text x="16" y="95" font-size="12.5" fill="#435468">CMRC 2018 · 本地问答对照</text>
+<rect x="16" y="109" rx="2" width="226" height="4" fill="#c7e8de"/>
+<rect x="16" y="109" rx="2" width="75.7" height="4" opacity="0.55" fill="#05756b"/>
+<rect x="16" y="117" rx="2" width="226" height="4" fill="#c7e8de"/>
+<rect x="16" y="117" rx="2" width="104.0" height="4" opacity="1" fill="#05756b"/>
+  </g>
+</svg>

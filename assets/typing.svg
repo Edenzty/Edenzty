@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 30" width="422" height="30" role="img" aria-labelledby="title">
+  <title id="title">做能核对出处的 RAG 问答。 检查 29 分钟和 30 分钟的处理差异。 验证权限变化后哪些记忆仍能保留。</title>
+  <style>.copy{fill:#192d48}.accent{fill:#017366}
+@media(prefers-color-scheme:dark){.copy{fill:#e5efff}.accent{fill:#b4f699}}
+@media(prefers-reduced-motion:no-preference){
+.line{opacity:0;animation:type 15s steps(20,end) infinite}
+.l1{animation-delay:5s}.l2{animation-delay:10s}
+@keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0)}14%,33.25%{opacity:1;clip-path:inset(0 0 0 0)}33.33%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+.cursor{animation:blink 1.2s steps(2,end) infinite}
+@keyframes blink{50%{opacity:0}}}
+@media(prefers-reduced-motion:reduce){.l1,.l2,.cursor{display:none}}</style>
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<path d="m3 8 7 7-7 7" stroke="#139683" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="line l0" opacity="1"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">做能核对出处的 RAG 问答。<tspan class="accent cursor">▍</tspan></text></g>
+<g class="line l1" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">检查 29 分钟和 30 分钟的处理差异。<tspan class="accent cursor">▍</tspan></text></g>
+<g class="line l2" opacity="0"><text x="22" y="21" font-size="17.5" font-weight="600" class="copy" fill="#192d48">验证权限变化后哪些记忆仍能保留。<tspan class="accent cursor">▍</tspan></text></g>
+  </g>
+</svg>

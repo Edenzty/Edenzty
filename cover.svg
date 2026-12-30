@@ -1,48 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="180" viewBox="0 0 1080 180" role="img" aria-labelledby="title desc">
-  <title id="title">Edenzty · AI Product Portfolio</title>
-  <desc id="desc">A magnifying glass highlights a passage in a source document.</desc>
-  <defs>
-    <linearGradient id="sky" x2="100%" y2="22%">
-      <stop stop-color="#0a1d33"/>
-      <stop offset=".60" stop-color="#10304b"/>
-      <stop offset="1" stop-color="#135359"/>
-    </linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#aeffec" opacity=".28"/>
-    </pattern>
-    <clipPath id="frame"><rect width="1080" height="180" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)" stroke-linecap="round">
-    <rect width="1080" height="180" fill="url(#sky)"/>
-    <rect x="396" width="684" height="180" fill="url(#grid)"/>
-    <g fill="none" stroke="#69dcda" stroke-width="1.5" opacity=".4">
-      <path d="M358 186C475 183 491 48 608 48H730M398 186C507 180 518 74 630 74H740M448 186C538 179 572 100 652 100H730M500 186C568 175 606 126 676 126H730"/>
-      <path d="M888 115H969Q1000 115 1016 88L1088 -26M888 140H987Q1018 140 1034 113L1088 28M888 165H1005Q1036 165 1052 138L1088 82"/>
-    </g>
-    <g fill="#87f6d6">
-      <circle cx="608" cy="48" r="4.5"/><circle cx="630" cy="74" r="3.5"/><circle cx="969" cy="115" r="4.5"/>
-    </g>
-    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-      <text x="46" y="96" font-size="76" letter-spacing="-2.5" font-weight="700" fill="#f5fafc">Edenzty</text>
-      <path d="M50 134h31" stroke="#75edd1" stroke-width="4"/>
-      <text x="96" y="140" font-size="18" font-weight="600" letter-spacing="3.3" fill="#96f4dc">AI PRODUCT PORTFOLIO</text>
-    </g>
-    <g transform="rotate(-9 786 95)" stroke-width="2">
-      <rect x="709" y="25" width="191" height="130" rx="13" fill="#18495f" stroke="#59aea9"/>
-      <rect x="723" y="35" width="191" height="130" rx="13" fill="#216177" stroke="#8ddccb"/>
-    </g>
-    <rect x="743" y="19" width="191" height="137" rx="13" fill="#effaff"/>
-    <path d="M767 43h47" stroke="#21556d" stroke-width="8"/>
-    <path d="M767 66h134M767 83h91M767 118h122M767 135h49" stroke="#a2c3d4" stroke-width="5"/>
-    <rect x="761" y="93" width="135" height="16" rx="4" fill="#7aecd1"/>
-    <path d="M767 101h107" stroke="#096660" stroke-width="4"/>
-    <path d="m927 119 42 38" stroke="#0d273d" stroke-width="19"/>
-    <path d="m930 122 39 35" stroke="#87f6d6" stroke-width="11"/>
-    <circle cx="897" cy="92" r="45" fill="#e2f7ff" stroke="#0d273d" stroke-width="10"/>
-    <circle cx="897" cy="92" r="42" fill="none" stroke="#60dfc3" stroke-width="4"/>
-    <path d="M870 76h47M875 115h32" stroke="#93bacd" stroke-width="6"/>
-    <rect x="862" y="85" width="70" height="20" rx="5" fill="#60eac6"/>
-    <path d="M870 95h50" stroke="#12545c" stroke-width="5"/>
-    <path d="M995 30v22m-11-11h22M679 108v14m-7-7h14" stroke="#b2f6e7" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 200" width="1080" height="200" role="img" aria-labelledby="title">
+  <title id="title">tangyun zhu · Edenzty · 北京交通大学通信工程硕士在读 · 2028 届 · AI 产品经理实习 · 宝可梦爱好者</title>
+  <style>.track{stroke-dasharray:64 1000;stroke-dashoffset:-320;animation:follow 10s linear infinite}
+@keyframes follow{0%{stroke-dashoffset:65}95%,100%{stroke-dashoffset:-670}}
+@media(prefers-reduced-motion:reduce){.track{animation:none;stroke-dasharray:0 1;opacity:0}}</style>
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<defs><linearGradient id="night" x2="1" y2=".3">
+  <stop stop-color="#0d152a"/><stop offset="1" stop-color="#172449"/>
+</linearGradient></defs><rect width="1080" height="200" rx="18" fill="url(#night)"/>
+<circle cx="46" cy="41" r="5" fill="#caff91"/>
+<text x="63" y="48" font-size="18" letter-spacing="3" font-weight="650" fill="#caff91">EDENZTY / AI PRODUCT LAB</text>
+<text x="38" y="119" font-size="55" letter-spacing="-1.4" font-weight="700" fill="#f9fcff">tangyun zhu</text>
+<path d="M402 86v35" stroke="#7589ab" stroke-width="2"/>
+<text x="426" y="114" font-weight="600" font-size="29" fill="#caff91">AI 产品经理实习</text>
+<text x="40" y="167" font-size="23" letter-spacing="1" fill="#e4efff">北京交通大学　·　通信工程硕士在读　·　2028 届</text>
+<g transform="translate(426 19)">
+  <rect width="203" height="44" rx="22" fill="#23344f" stroke="#455b77"/>
+  <g transform="translate(12 6) scale(2)"><g shape-rendering="crispEdges" transform="translate(0 0)" stroke="none">
+  <path fill="#080f20" d="M5 0h6v1h2v1h1v1h1v2h1v6h-1v2h-1v1h-1v1h-2v1H5v-1H3v-1H2v-1H1v-2H0V5h1V3h1V2h1V1h2Z"/>
+  <path fill="#ff545b" d="M5 1h6v1h2v1h1v2h1v2h-4V6h-1V5H6v1H5v1H1V5h1V3h1V2h2Z"/>
+  <path fill="#c62747" d="M11 2h2v1h1v2h1v2h-4V6h1V5h1V4h-1V3h-1Z"/>
+  <path fill="#fff" d="M4 3h3v1H5v1H3V4h1Z"/>
+  <path fill="#d6e3f0" d="M1 9h4v1h1v1h4v-1h1V9h4v2h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1Z"/>
+  <path fill="#fff" d="M1 9h4v1h1v1h4v-1h1V9h2v1h-1v2h-2v1H4v-1H3v-1H2v-1H1ZM7 6h2v1h1v2H9v1H7V9H6V7h1Z"/>
+  <path fill="#b0c7dd" d="M9 8h1v1H9v1H7V9h2Z"/>
+</g></g>
+  <text x="55" y="30" font-size="21" font-weight="600" letter-spacing="1" fill="#f1f6ff">宝可梦爱好者</text>
+</g>
+<g transform="translate(707 14)">
+  <rect x="13" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="13" y="122" width="14" height="14" rx="3" fill="#25867e"/>
+  <rect x="31" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="31" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="49" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="67" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="85" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="103" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="121" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="139" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="157" y="14" width="14" height="14" rx="3" fill="#97f8c6"/>
+  <rect x="157" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="157" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="157" y="68" width="14" height="14" rx="3" fill="#25867e"/>
+  <rect x="157" y="86" width="14" height="14" rx="3" fill="#44c9a7"/>
+  <rect x="157" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="157" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="175" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="193" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="211" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="229" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="247" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="247" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="247" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="247" y="68" width="14" height="14" rx="3" fill="#44c9a7"/>
+  <rect x="247" y="86" width="14" height="14" rx="3" fill="#44c9a7"/>
+  <rect x="247" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="247" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="265" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="283" y="104" width="14" height="14" rx="3" fill="#44c9a7"/>
+  <rect x="283" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="68" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="86" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="104" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="301" y="122" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="319" y="14" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="319" y="32" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="319" y="50" width="14" height="14" rx="3" fill="#284060"/>
+  <rect x="319" y="68" width="14" height="14" rx="3" fill="#97f8c6"/>
+  <path class="track" d="M-5 129 H92 V21 H164 V93 H254 V75 V93 H290 V111 H326 V75 H355" fill="none" stroke="#d3fc86" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="13" y="162" font-size="16" letter-spacing="1.4" fill="#c0d1e6">公开贡献快照 · 2026.12.30</text>
+</g>
   </g>
 </svg>

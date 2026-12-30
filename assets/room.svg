@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 138" width="258" height="138" role="img" aria-labelledby="title">
+  <title id="title">预约建议通过复判 · 9 → 14 / 14 题 · 自编用例 · 两版存档答复</title>
+
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<rect x=".5" y=".5" width="257" height="137" rx="11" fill="#f0f6ff" stroke="#d4e5fc"/>
+<g transform="translate(15 17) scale(0.735)" fill="none" stroke="#195caa" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></g>
+<text x="39" y="31" font-weight="650" font-size="14.5" fill="#195caa">预约建议通过复判</text>
+<g transform="translate(226 17) scale(0.65)" fill="none" stroke="#195caa" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+<text x="15" y="71" fill="#16243a" font-size="28" font-weight="700">9</text>
+<g transform="translate(0 0)"><path d="M43 61h18m-6-6 6 6-6 6" fill="none" stroke="#195caa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="71" fill="#16243a" font-size="28" font-weight="700">14</text></g>
+<text x="112" y="70" fill="#435468" font-size="13">/ 14 题</text>
+<text x="16" y="95" font-size="12.5" fill="#435468">自编用例 · 两版存档答复</text>
+<rect x="16" y="109" rx="2" width="226" height="4" fill="#d4e5fc"/>
+<rect x="16" y="109" rx="2" width="145.3" height="4" opacity="0.55" fill="#195caa"/>
+<rect x="16" y="117" rx="2" width="226" height="4" fill="#d4e5fc"/>
+<rect x="16" y="117" rx="2" width="226.0" height="4" opacity="1" fill="#195caa"/>
+  </g>
+</svg>

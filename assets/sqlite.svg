@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 28" width="85" height="28" role="img" aria-labelledby="title">
+  <title id="title">SQLite</title>
+
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<rect x=".5" y=".5" width="84" height="27" rx="6" fill="#f6f8fa" stroke="#cfd9e4"/>
+<g transform="translate(8 6) scale(0.66)" fill="none" stroke="#2379a2" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13c0 4.5 16 4.5 16 0v-13M4 12c0 4.5 16 4.5 16 0"/></g>
+<text x="30" y="18.5" font-size="13" font-weight="650" fill="#192d48">SQLite</text>
+  </g>
+</svg>

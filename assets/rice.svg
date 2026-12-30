@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 28" width="72" height="28" role="img" aria-labelledby="title">
+  <title id="title">RICE</title>
+
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<rect x=".5" y=".5" width="71" height="27" rx="6" fill="#f6f8fa" stroke="#cfd9e4"/>
+<g transform="translate(8 6) scale(0.66)" fill="none" stroke="#aa5a12" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 2.5 2.5L9 5M12 7h9M2 16l2.5 2.5L9 14m3 2h9"/></g>
+<text x="30" y="18.5" font-size="13" font-weight="650" fill="#192d48">RICE</text>
+  </g>
+</svg>

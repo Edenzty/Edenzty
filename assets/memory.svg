@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 138" width="258" height="138" role="img" aria-labelledby="title">
+  <title id="title">记忆迁移权限验证 · 24 组本地合成用例 · 未导入 8 · 重建 8 · 完整保留 8</title>
+
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif">
+<rect x=".5" y=".5" width="257" height="137" rx="11" fill="#f7f4ff" stroke="#e3dafa"/>
+<g transform="translate(15 17) scale(0.735)" fill="none" stroke="#6c4d9b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5Z"/><path d="m8 12 3 3 5-6"/></g>
+<text x="39" y="31" font-weight="650" font-size="14.5" fill="#6c4d9b">记忆迁移权限验证</text>
+<g transform="translate(226 17) scale(0.65)" fill="none" stroke="#6c4d9b" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+<text x="15" y="71" fill="#16243a" font-size="28" font-weight="700">24</text>
+
+<text x="57" y="70" fill="#435468" font-size="13">组本地合成用例</text>
+<text x="16" y="95" font-size="12.5" fill="#435468">未导入 8 · 重建 8 · 完整保留 8</text>
+<rect x="16" y="109" rx="3" width="72" height="12" fill="#6c4d9b" opacity="0.4"/>
+<rect x="93" y="109" rx="3" width="72" height="12" fill="#6c4d9b" opacity="0.7"/>
+<rect x="170" y="109" rx="3" width="72" height="12" fill="#6c4d9b" opacity="1"/>
+  </g>
+</svg>
